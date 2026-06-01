@@ -1,0 +1,8 @@
+2026-06-01 14:48:08,547 | INFO | __main__ | HTTP "GET / HTTP/1.1" 200 -
+2026-06-01 14:48:08,926 | INFO | __main__ | HTTP "GET /api/status HTTP/1.1" 200 -
+2026-06-01 14:48:09,039 | INFO | __main__ | HTTP "GET /favicon.ico HTTP/1.1" 404 -
+2026-06-01 14:48:21,044 | INFO | __main__ | HTTP "GET / HTTP/1.1" 200 -
+2026-06-01 14:48:24,055 | WARNING | __main__ | UI validation failed: stop-price is only supported for STOP_LIMIT orders
+2026-06-01 14:48:24,055 | INFO | __main__ | HTTP "POST /api/order HTTP/1.1" 400 -
+2026-06-01 14:48:50,848 | WARNING | __main__ | UI validation failed: Missing credentials. Set BINANCE_API_KEY and BINANCE_API_SECRET environment variables.
+2026-06-01 14:48:50,848 | INFO | __main__ | HTTP "POST /api/order HTTP/1.1" 400 -
